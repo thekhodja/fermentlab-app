@@ -1,5 +1,5 @@
-const BUILD = "ffad87eac6c1cb7389ae8b7549801db81f120026b2b2821fa205141fe8aaeaab";
-const HASHES = {"index.html":"9ee1603e0ef2c4bc1d7053b2934092e5080b9821c5da4699f5eefe2120faaab2","licenses.txt":"3f9913c35ef15f46e860b68c084d945a817994a983998b1964a3c01a3a97b93d","manifest.webmanifest":"3700bf62581cdc39e10c82992099582cadebb43d0c953ba600e6cd6b0be6f380","icon-192.png":"ce9a49683eade51cb5069d06e8a3695ea2a9686c2a43fb2414dbfdebb4b7d94a","icon-512.png":"a2a0be1707d148eb35c8941325b8a86e82bfe9133623c42d15c0826d9b6da9b4","maskable-512.png":"4296f9efcca7db8a35c48bee1ed1a63e6417ca5ccc76c697e8fc812c0500317b","apple-touch-icon.png":"5f2f14a869881054bb8616950fc5dfc7ed5f229baa9596b329404d761beb045c"};
+const BUILD = "74da97a9d54a0ef9629106db7df160c06afb02774c60cd9dc083de18b16e3e4a";
+const HASHES = {"index.html":"e6f07be210f583d310e99a99c9c968fa898445f6019691b491bb129e04906dcd","licenses.txt":"3f9913c35ef15f46e860b68c084d945a817994a983998b1964a3c01a3a97b93d","manifest.webmanifest":"3700bf62581cdc39e10c82992099582cadebb43d0c953ba600e6cd6b0be6f380","icon-192.png":"ce9a49683eade51cb5069d06e8a3695ea2a9686c2a43fb2414dbfdebb4b7d94a","icon-512.png":"a2a0be1707d148eb35c8941325b8a86e82bfe9133623c42d15c0826d9b6da9b4","maskable-512.png":"4296f9efcca7db8a35c48bee1ed1a63e6417ca5ccc76c697e8fc812c0500317b","apple-touch-icon.png":"5f2f14a869881054bb8616950fc5dfc7ed5f229baa9596b329404d761beb045c"};
 const base = self.registration.scope;
 const prefix = "fermentlab:" + base + "|";
 const current = prefix + BUILD;
